@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:56:38.870Z",
+  "generatedAt": "2026-12-20T17:10:21.701Z",
   "sources": {
     "kanban": "https://github.com/samuelfreemanjobs-hash/Revenue-Systems-Engineer-Master-Vault/blob/main/agents/disklordz/kanban.yaml",
     "businessOs": "https://github.com/samuelfreemanjobs-hash/Revenue-Systems-Engineer-Master-Vault/blob/main/agents/disklordz/business-os.yaml",
@@ -343,7 +343,7 @@
       "path": "repo-wide",
       "workflow": "nightly-qa.yml",
       "ciStatus": "failure",
-      "ciDate": "2026-12-19"
+      "ciDate": "2026-12-20"
     },
     {
       "name": "Lane Bus",
